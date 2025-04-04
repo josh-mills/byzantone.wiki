@@ -11,15 +11,19 @@ into application.
 
 ## Ἄγια (Papadic)
 
-Boyer, Chapter 3, Lesson I, p. 198.
+Boyer, Chapter 3, Lesson I, p. 198, and Lesson VII, p. 277.
 
 ### Basic Scale
 
 - soft diatonic
+- πα is the typical upper limit, but if the melody surpasses this into a higher
+  tetrachords (e.g., stepping up to βου), the trochos technique can alter the
+  intervals.
+- It probably makes sense to take Ζω as a typical lower limit.
 
 ### Dominant Tones
 
-- Δι (base)
+- Δι (base, and final ending)
 - upper ζω (for medial cadences)
 - upper νη (for incomplete or medial cadences; climactic gesture)
 - upper πα (rare)
@@ -52,6 +56,16 @@ Boyer, Chapter 3, Lesson I, p. 198.
   - When Δι is the dominant tone of the phrase and the overall trajectory is a
     descent to Δι, ζω is flattened by four units or, if held longer than a
     single beat, perhaps by two units.
+
+### Reciting Tone
+
+- Begins and ends on Δι with reciting tone of ζω.
+
+### Ison
+
+- Δι is standard.
+- At cadence points, where the melody comes to rest on Κε before resolution to
+  Δι, the ison may drop to Πα, evoking a plagal first mode feel.
 
 # Plagal Mode One
 
