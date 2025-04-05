@@ -9,7 +9,7 @@ into application.
 
 # Mode Four
 
-## Ἄγια (Papadic)
+## Αγια (Papadic)
 
 Boyer, Chapter 3, Lesson I, p. 198, and Lesson VII, p. 277.
 
@@ -74,3 +74,50 @@ Boyer, Chapter 3, Lesson I, p. 198, and Lesson VII, p. 277.
 # Plagal Mode Three
 
 # Plagal Mode Four
+
+## Neagie (Eirmologic, Sticheraric, Papadic)
+
+Boyer, Chapter 3, Lesson II, pp. 207–222.
+
+### Basic Scale
+
+- soft diatonic
+- lower GA appears, just below the lower tetrachord.
+- often ascends to its upper tetrachord, the Agia tetrachord, up to ni.
+
+### Dominant Tones
+
+- Ni (base, and final cadence)
+- Bou (for medial cadences)
+- Di (for both complete and incomplete cadences)
+
+### Melodic Attractions
+
+- Zo -> Ni
+  - Zo is sharpened by two or four units when ascending to the mode's base, Ni.
+- Pa -> Bou
+  - When passing from Ni–Pa–Bou in an unaccented position, Pa is sharpened by two units.
+  - When passing from Ni–Pa-Bou in a cadential or accented posiiton, Pa is
+    sharpened by four units.
+  - When acting as a lower neighbor to Bou, Pa is sharpened by four units.
+- Ga -> Di
+  - When Di is a cadence point, Ga can be sharpened by two or four units, acting
+    as the leading tone.
+- zo
+  - This is typically flattened by four units when descending, including when
+    functioning as the upper bound of the phrase.
+  - When ascending, the phrase will be functioning within the Agia tetrachord,
+    and the attractions as described in [Αγια](#αγια-papadic) apply.
+
+### Reciting Tone
+
+- Begins and ends on Ni, moves quickly to Bou as a medial reciting tone, then
+  continues up to Di as the main reciting tone.
+
+### Ison
+
+- Ni, so long as the melody remains in the main tetrachord (may follow the
+  melody when the melody dips below Ni).
+- Di, when the melody moves into the upper tetrachord and the Agia modal
+  structure comes into play.
+- Lower Di, in anticipation of final cadences. 
