@@ -9,13 +9,83 @@ into application.
 
 # Mode Four
 
-## Αγια (Papadic)
+## Legetos (Eirmologic)
 
-Boyer, Chapter 3, Lesson I, p. 198, and Lesson VII, p. 277.
+Boyer, Chapter 3, Lesson III, pp. 223–235. Medial fourth mode, halfway between
+the authentic fourth mode Agia on Di and the plagal fourth mode Neagie on Ni.
 
 ### Basic Scale
 
 - soft diatonic
+- tetrachordal structure
+  - DI is the lower bound, with a lower Agia diatonic tetrachord of 12-10-8
+    DI–Ni
+  - This is followed by a neagie _trichord_, ni–pa–bou, 12-10.
+  - Legetos tetrachord, 8-12-10, Bou–Ke, although there's an asterisk on this.
+  - Uncoupling tone from Ke to zo
+  - Upper legetos totrachord, 8-12-10 from zo.
+- On Ke
+  - When the melody looks forward to a cadence on Bou, the standard position of
+    Ke within the scale is pulled down by two units so there is a true
+    tetrachord (8-12-10) from Bou to Ke.
+  - Ke will be in its higher, natural position when this is not the case, such
+    as when the melody moves into Agia on Di, or when passing from zo-flat down
+    to Di.
+
+### Dominant Tones
+
+- Bou, base and final, used for both complete and incomplete cadences.
+- Di, for complete and incomplete cadences; also for complete cadences when in
+  Agia.
+- Upper zo (rarely), when acting as the base of the upper Legetos tetrachord.
+  Expressive gesture.
+
+### Melodic Attractions
+
+- Pa -> Bou
+  - when passing from Ni–Pa–Bou, Pa is sharpened by two or four units
+  - when a lower neighbor to Bou (or when coming from above), Pa is sharpened by
+    four units (and sometimes but rarely six)
+  - lots of subtle context around this one and when Pa remains natural vs being
+    sharpened towards Bou.
+- Ga -> Di
+  - Ga may be sharpened by two or four units when approaching a cadence on Di,
+    or if leading into a phrase in Agia.
+- Ke -> zo
+  - Ke is often sharpened by four units when ascending to a natural zo, where zo
+    is functioning within an Agia phrase, or as the fifth of Legetos.
+- zo-flat
+  - zo is typically flattened by bour units when descending to Di.
+- Ke -> Di
+  - when the phrase is proceding to a cadence on Bou, Ke will be flattened by
+    two units to form a true tetrachord (perfect fourth) with Bou. See note
+    above on basic scale.
+
+### Reciting Tone
+
+- begins on Bou, or sometimes on Ni leading up to Bou through sharpened Pa, to a
+  reciting tone of Di.
+
+### Ison
+
+- Base of Bou is typically held as the ison.
+- Ison may follow the melody when it dips below
+- When the melody shifts to a different tetrachord where it will cadence on a
+  different base, thi ison shifts to reflect that from the beginning of the
+  phrase.
+
+
+## Αγια (Papadic)
+
+Boyer, Chapter 3, Lesson I, pp. 198–206, and Lesson VII, pp. 277–284.
+
+### Basic Scale
+
+- soft diatonic
+- tetrachordal structure:
+  - Diatonic 12-10-8 tetrachord Ni–Ga, 
+  - with an uncoupling tone (12) to Di,
+  - followed by another 12-10-8 tetrachord Di–ni.
 - πα is the typical upper limit, but if the melody surpasses this into a higher
   tetrachords (e.g., stepping up to βου), the trochos technique can alter the
   intervals.
@@ -82,6 +152,12 @@ Boyer, Chapter 3, Lesson II, pp. 207–222.
 ### Basic Scale
 
 - soft diatonic
+- tetrachordal structure:
+  - "neagie" 12-10-8 tetrachord from Ni to Ga
+  - uncoupling tone from Ga to Di
+  - Agia 12-10-8 tetrachord from Gi to ni
+  - "lower" 12-10-8 tetrachord beneath the base, DI to Ni
+  - supplemental tone (12) beneath this lower tetrachord, GA to DI
 - lower GA appears, just below the lower tetrachord.
 - often ascends to its upper tetrachord, the Agia tetrachord, up to ni.
 
