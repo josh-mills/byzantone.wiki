@@ -3,6 +3,46 @@ into application.
 
 # Mode One
 
+## Ananes (Papadic)
+
+### Basic Scale
+
+Boyer, Chapter 3, Lesson IV, pp. 236–240.
+
+### Basic Scale
+
+- soft diatonic
+- tetrachordal structure:
+  - plagal I 10-8-12 tetrachord Pa–Di
+  - uncoupling tone Di to Ke
+  - authentic 10-8-12 tetrachord Ke–pa, where the high pa is the normal upper
+    limit
+  - if the melody ascends beyond upper pa, bou must be a perfect fifth above Ke,
+    so phthora of Pa will be placed on Ke, creating a plagal first mode
+    structure.
+- plagal first mode applies in lower tetrachord.
+
+
+### Dominant Tones
+
+- Ke, base and final, cadence point for all cadences
+- upper Ni, for medial cadences
+- upper Pa, for incomplete and medial cadences. Climactic gesture.
+- lower Pa, as a shift into plagal first mode.
+
+### Melodic Attractions
+
+- zo -> ni (upper)
+  - when zo ascends to ni, zo in sharpened by two units
+- pa -> ni (upper)
+  - when ni is dominant, it may also attract pa down from above, either two or
+    four units.
+- ni -> pa (upper)
+  - when pa is dominant, as in a climactic gesture, ni may be attracted upward, two or four units
+- Ga -> Di
+  - When Ga is a lower neighbor to Di, where Di then proceeds back up to the
+    upper tetrachord, Ga is sharpened by four or six units.
+
 # Mode Two
 
 # Mode Three
