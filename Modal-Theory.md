@@ -5,8 +5,6 @@ into application.
 
 ## Ananes (Papadic)
 
-### Basic Scale
-
 Boyer, Chapter 3, Lesson IV, pp. 236–240.
 
 ### Basic Scale
@@ -42,6 +40,55 @@ Boyer, Chapter 3, Lesson IV, pp. 236–240.
 - Ga -> Di
   - When Ga is a lower neighbor to Di, where Di then proceeds back up to the
     upper tetrachord, Ga is sharpened by four or six units.
+
+## Lower First Mode, Eirmologic: Ananes Eirmologic
+
+Boyer, Chapter 3, Lesson V, pp. 241–253.
+
+### Basic Scale
+
+- soft diatonic
+- tetrachord structure:
+  - lower tetrachord 10–8–12, Ke–Pa
+  - plagal I 10–8–12 tetrachord Pa–Di
+  - uncoupling tone De to Ke
+  - authentic tetrachord 10–8–12, Ke–pa.
+- Di–ni forms an Agia tetrachord, 12–10–8.
+
+### Dominant Tones
+
+- Pa, base and final, cadence point for both complete and incomplete cadences
+- Di, for incomplete cadences.
+  - also, reciting tone for psalm verses.
+  - important pivot point when shifting into agia (authentic fourth)
+- Ga, for some incomplete cadences
+- Ke, as a resting point, usually to set up a cadence on Di.
+
+### Melodic Attractions
+
+- Ga -> Di
+  - when there is a cadence point on Di, or where leading into a phrase in Agia,
+    Ga can be sharpened by 2 or 4 units.
+- Bou -> Ga
+  - when cadencing on Ga, Bou will be sharpened by 2 units
+  - implicit optional attraction upward by two units (very rarely notated)
+- Di -> Ga
+  - downward attraction Di to Ga is possible, 4 units
+- zo
+  - flattened 4 units when descending, which is most of the time.
+  - when in the context of Agia, those tendencies apply.
+
+### Reciting Tone
+
+- begins on Pa, leaps directly to reciting tone Di (sometimes touching Ga first). Ends on Di.
+
+### Ison
+
+- Pa, base of the mode (may follow when melody dips below).
+- Di, when the melody ascends into the agia tetrachord and cadences on Di
+- Note: for final cadences, when the ison follows the melody down to Ni, it should not stay there for the cadence.
+Do not attempt to harmonize Bou with Ni.
+
 
 # Mode Two
 
@@ -123,7 +170,7 @@ Boyer, Chapter 3, Lesson I, pp. 198–206, and Lesson VII, pp. 277–284.
 
 - soft diatonic
 - tetrachordal structure:
-  - Diatonic 12-10-8 tetrachord Ni–Ga, 
+  - Diatonic 12-10-8 tetrachord Ni–Ga,
   - with an uncoupling tone (12) to Di,
   - followed by another 12-10-8 tetrachord Di–ni.
 - πα is the typical upper limit, but if the melody surpasses this into a higher
@@ -236,4 +283,4 @@ Boyer, Chapter 3, Lesson II, pp. 207–222.
   melody when the melody dips below Ni).
 - Di, when the melody moves into the upper tetrachord and the Agia modal
   structure comes into play.
-- Lower Di, in anticipation of final cadences. 
+- Lower Di, in anticipation of final cadences.
