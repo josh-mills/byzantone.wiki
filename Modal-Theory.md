@@ -273,6 +273,52 @@ Boyer, Chapter 3, Lesson I, pp. 198–206, and Lesson VII, pp. 277–284.
 - At cadence points, where the melody comes to rest on Κε before resolution to
   Δι, the ison may drop to Πα, evoking a plagal first mode feel.
 
+
+## Sticheraric Fourth (Paramedial), Agia "Fourth-First"
+
+Boyer, Chapter 3, Lesson VII, pp. 268–276.
+
+### Basic Scale
+
+- soft diatonic
+- tetrachordal structure:
+  - lowest tetrachord, 12-10-8 DI to Ni
+  - uncoupling tone 12 from Ni to Pa
+  - Agia-Pa tetrachord 10–8–12 Pa to Di
+  - Agia tetrachord 12–10–8 Di to ni
+  - uncoupling step 12 up to pa
+- hybrid:
+  - Legetos tetrachord 8–12–10 Bou through Ke
+  - whole step (12) up to Zo from there
+
+### Dominant Tones
+
+This is essentially a flexible hybrid mode combining characteristics of
+sticheraric lower first mode (ananes), eirmologic medial fourth mode (legetos),
+and authentic fourth mode (agia).
+
+- Pa (from stichararic lower first)
+- Bou (from eirmologic medial fourth)
+- Ga (from sticheraric lower first)
+- Di (from sticheraric lower first, eirmologic medial fourth, and authentic fourth)
+- Zo (from authentic fourth)
+- ni (from authentic fourth)
+
+Bou is used for final endings
+
+### Melodic Attractions
+
+See the other modes. They basically all apply.
+
+### Reciting Tone
+
+- Pa
+
+### Ison
+
+Hybrid, so, Pa, or Bou, or Di, each from the beginning of the phrase in question.
+
+
 # Plagal Mode One
 
 # Plagal Mode Two
