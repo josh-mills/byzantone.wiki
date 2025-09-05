@@ -90,6 +90,55 @@ Boyer, Chapter 3, Lesson V, pp. 241–253.
 Do not attempt to harmonize Bou with Ni.
 
 
+## Lower First Mode, Sticheraric and Papadic (Ananes)
+
+Boyer, Chapter 3, Lesson VI, pp. 254–267.
+
+### Basic Scale
+
+- soft diatonic
+- tetrachordal structure:
+  - assuming basically the same as with Eirmologic for normal range.
+  - when the melody descends down a fifth beneath its base, to low DI, the intervals of Pa–Ke (10–8–12 | 12) are transposed down with it.
+  The phthora of Ke is placed on Pa to indicate this.
+  (This structure is known as the "Trochos", the "wheel", pp. 258–60.)
+    - this also has the effect of making Bou function as zo', thus being flattened towards Pa.
+    - when singing on parallagi, the syllables will change to reflect the change in scale structure.
+
+### Dominant Tones
+
+- Pa, base and final, cadence points for both complete and incomplete cadences. Also, reciting tone.
+- Ga, cadence point for incomplete cadences.
+- Di, cadence point for incomplete cadences.
+  - For sticheraric melodies, usually restricted to climactic moments, such as the penultimate phrase.
+  - For papadic melodies, more frequent, and often a pivot point to authentic fourth mode agia.
+- Ke, for papadic melodies, especially as a pivot into authentic first mode on Ke.
+
+### Melodic Attractions
+
+- Bou -> Ga
+  - When Ga is dominant, Bou is attracted upward by two units when in passing or neighbor tone, or four units when Ga is a cadence point.
+- Di -> Ga
+  - Di _can_ be attracted downward by two, four, or six (most commonly four) units when Ga is dominant.
+- Ga -> Di
+  - Ga can be attracted upward by two or four units where Di functions as a cadence point.
+- zo
+  - flattened 4 units when descending, which is most of the time.
+  - when in the context of Agia, those tendencies apply.
+
+### Reciting Tone
+
+- reciting tone of Pa, base of scale, with pickup of Ni or even low DI.
+
+### Ison
+
+- Pa, base of tone.
+- When melody dips below, ison will follow.
+- When trochos is applied, ison shifts down to low DI.
+- Some schools will treat cadences on Ga as third mode or grave mode and thus shift ison to Ga. JMB does not recommend this.
+- As with eirmologic mode, do not attempt to harmonize Bou with Ni for cadences.
+
+
 # Mode Two
 
 # Mode Three
