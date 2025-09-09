@@ -321,6 +321,56 @@ Hybrid, so, Pa, or Bou, or Di, each from the beginning of the phrase in question
 
 # Plagal Mode One
 
+## Sticheraric / Papadic Plagal First (Aneanes)
+
+Boyer, Chapter 4, Lesson I, pp. 294–307.
+
+### Basic Scale
+
+- soft diatonic
+- tetrochordal structure:
+  - lowest mode 1 tetrachord, 10–8–12 KE to Pa
+  - plagal 1 tetrachord, 10–8–12 Pa to Di
+  - Either:
+    - uncoupling tone Di to Ke, followed by authentic 1 tetrachord 10–8–12 Ke to pa; or
+    - hard diatonic agia, 12–6–12 Di to ni.
+  - whole tone down to low DI at the bottom
+- note the characteristic permanent flat on zo, except when in authentic mode 1
+
+### Dominant Tones
+
+- Pa (base, final for papadic melodies)
+- Di (final for all sticheraric melodies)
+- Ke (for incomplete cadences, and pivot point into authentic mode I)
+  - Ke is also the final for fast sticheraric
+- Ga (incomplete cadences, papadic only)
+
+### Melodc Attractions
+
+- Ga -> Di
+  - Ga may be attracted by 2, 4, or 6 units, especially at cadence points
+- Zo: flattened when
+  - descending to Di,
+  - when upper neighbor to Ke
+  - with the Ajém (permament flat)
+- Di -> Ga (papadic)
+  - when Ga is dominant, Di may be attracted down by four units (similar to lower first mode)
+- Bou -> Ga (papadic)
+  - when Ga is dominant, Bou may be attracted up by two units (similar to lower first mode)
+  - also, if ison drops to low Ke, Bou will be sharpened by two units for the perfect fifth
+
+### Reciting Tone
+
+- primary reciting tone is Di
+
+### Ison
+
+- Primarily Pa.
+- Ke, when the melody uses the authentic first mode on Ke
+- Di, when using the agia tetrachord (either soft or hard diatonic) on Di
+- low Ke, not particularly common; requires a sharpening of Bou by two units
+
+
 # Plagal Mode Two
 
 # Plagal Mode Three
