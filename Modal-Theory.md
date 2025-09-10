@@ -213,7 +213,7 @@ the authentic fourth mode Agia on Di and the plagal fourth mode Neagie on Ni.
 
 ## Αγια (Papadic)
 
-Boyer, Chapter 3, Lesson I, pp. 198–206, and Lesson VII, pp. 277–284.
+Boyer, Chapter 3, Lesson I, pp. 198–206, and Lesson VIII, pp. 277–284.
 
 ### Basic Scale
 
@@ -328,7 +328,7 @@ Boyer, Chapter 4, Lesson I, pp. 294–307.
 ### Basic Scale
 
 - soft diatonic
-- tetrochordal structure:
+- tetrachordal structure:
   - lowest mode 1 tetrachord, 10–8–12 KE to Pa
   - plagal 1 tetrachord, 10–8–12 Pa to Di
   - Either:
@@ -370,6 +370,44 @@ Boyer, Chapter 4, Lesson I, pp. 294–307.
 - Di, when using the agia tetrachord (either soft or hard diatonic) on Di
 - low Ke, not particularly common; requires a sharpening of Bou by two units
 
+## Eirmologic (Tetraphone)
+
+Boyer, Chapter 4, Lesson II, pp. 308–319
+
+### Basic Scale
+
+- soft diatonic
+- tetrachordal structure:
+  - intervals of Pa, but sung from Ke
+  - whole step 12, Pa to Bou
+  - transposed lowest I, 10–8–12, Bou to Ke
+  - plagal I "tetraphone", 10–8–12, Ke to pa
+  - 10 from bou up to ga (and I think that's the top)
+- phthora of Pa is placed on Ke.
+
+### Dominant Tones
+
+- Ke (base and final)
+- upper ni (incomplete cadences)
+- upper pa (reserved for climactic moments, fairly infrequent)
+
+### Melodic Attractions
+
+basically the same as authentic first mode on Ke
+
+- zo -> ni
+- pa -> ni
+- ni -> pa
+- ga -> bou
+  - high ga will be flattened four units to bou, similar to zo being flattened to Ke
+
+### Reciting Tone
+
+- reciting tone of Ke
+
+### Ison
+
+- Ke. The practice of shifting to Di for cadence points is frowned upon.
 
 # Plagal Mode Two
 
