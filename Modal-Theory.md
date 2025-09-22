@@ -5,7 +5,7 @@ into application.
 
 ## Ananes (Papadic)
 
-Boyer, Chapter 3, Lesson IV, pp. 236–240.
+Boyer, Chapter 3, Lesson IV, pp. 236–240; Chapter 4, Lesson III, pp. 320–329.
 
 ### Basic Scale
 
@@ -40,6 +40,15 @@ Boyer, Chapter 3, Lesson IV, pp. 236–240.
 - Ga -> Di
   - When Ga is a lower neighbor to Di, where Di then proceeds back up to the
     upper tetrachord, Ga is sharpened by four or six units.
+
+### Reciting Tone
+
+- begins on Pa or Di, moves immediately to Ke for intoning.
+
+### Ison
+
+- Ke, its base (will follow when melody drops below the base)
+- If the melody switches to a different mode, ison will change from the beginning of the phrase.
 
 ## Lower First Mode, Eirmologic: Ananes Eirmologic
 
@@ -142,6 +151,61 @@ Boyer, Chapter 3, Lesson VI, pp. 254–267.
 # Mode Two
 
 # Mode Three
+
+## Lower Third Mode (Eirmologic and Sticheraric)
+
+Boyer, Chapter 4, Lesson IV, pp. 330–345.
+Traditionally referred to just as "Third Mode"
+
+### Basic Scale
+
+- hard diatonic, but it may be better to think of this as soft diatonic with characteristic attractions
+- tetrachordal structure
+  - neagie tetrochord 12-10-8 from Ni to Ga
+  - mode III tetrachord 12-12-6 from Ga to Zo (ajém on Zo)
+  - Ananes tetrachord 10-8-12 Ke to pa (note overlap)
+  - ajém trichord 12-12 Zo to pa
+  - extra steps up, 10-8 pa to ga
+    - bou here may be flattened by four or sharpened by two units
+- strong connection to plagal first mode
+
+### Dominant Tones
+
+- Ga, base and final, but not typically used for cadence points in the middle of the melody.
+- Pa, the μέσος, or lower mediant; a secondary base of sorts. Cadence point for complete and incomplete cadences.
+- Ke, main cadence point for incomplete/medial cadences, and pivot point into authentic first mode.
+- Di, not used for cadences, but can be dominant in phrases that evoke other modes.
+
+### Melodic Attractions
+
+- Bou -> Ga
+  - Bou is attracted up to Ga by 2 units from its standard diatonic position, so that the interval Bou -> Ga is 6 units.
+ - When as a cadential neighbor or a lower neighbor, may be attracted by four units, making the interval four units.
+- Di -> Ke
+  - when Ke is dominant, Di may be sharpened by two units when passing Ga to Ke
+  - when Ke is dominant, Di may be sharpened four units when a neighbor tone to Ke
+- zo -> Ke
+  - when descending, zo will be flattened by four units (from its diatonic position)
+  - can be permanently flattened by ajém when ascending or dominant.
+  - basically, every upper zo is flat; it's just a matter of how it's conceived of and notated.
+    - (Exception to this when melody modulates to first mode on Ke.)
+- Pa -> Bou
+  - when setting up a Pa–Bou–Ga cadence, Pa will be attracted to Bou by four units.
+
+### Reciting Tone
+
+- Ke, but begins on Ga
+
+### Ison
+
+- base of Ga; or
+- secondary base of Pa (plagal first mode); or
+- Ni, when melody modulates to or evokes plagal fourth mode); or
+- Ke, hen the melody modulates to first mode on Ke
+
+Caution: the frequent changes should not be taken as a haphazard harmonization.
+These reflect the structure of the melody, and changes should be from the beginning of the phrase.
+
 
 # Mode Four
 
