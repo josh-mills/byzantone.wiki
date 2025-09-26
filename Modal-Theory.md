@@ -475,7 +475,50 @@ basically the same as authentic first mode on Ke
 
 # Plagal Mode Two
 
-# Plagal Mode Three
+## Grave, Plagal Mode Three (Eirmologic and Sticheraric)
+
+Boyer, Chapter 4, Leson V, pp. 346–357
+
+### Basic Scale
+
+- soft diatonic basic scale, but frequent ajém creates a consistent hard-diatonic
+- tetrachordal structure:
+  - neagie tetrachord, 12–10–8 Ni to Ga (Bou typically raised two units)
+  - barys tetrachord, 12–12–6 Ga to Zo (ajém applied to Zo)
+  - uncoupling tone 12 to ni
+  - upper mode III tetrachord 12–10–8 ni to ga
+    - (upper bou is flexible: -4 or +2)
+  - also, consider Di–ni 12–6–12 as a hard-diatonic agia tetrachord
+
+### Dominant Tones
+
+- Ga (base and final, for complete and final cadences)
+- Di (for incomplete cadences)
+- Pa (more of a diversion into third / plagal first)
+- Ni (not a cadence point, but prominent melodic)
+- Zo (flat, like Ni, not a cadence point, but prominent melodically)
+
+### Melodic Attractions
+
+- Bou -> Ga
+  - sharpened by 2 or 4 units (for final cadences) when the phrase is set to cadence on Ga
+  - also emerges theoretically from the ajém applied to Ga.
+- Pa -> Bou
+  - Pa may be raised by two or four units when ascending to Bou when headed to a cadence on Ga, or when evoking plagal fourth on Ni
+- Di -> Ke
+  - Ke may attract Di by two or four units where Ke is dominant (as in third mode)
+
+### Reciting Tone
+
+- begins on Ga, intone there for a bit, then moves to Di, then cadences according to the style of the piece
+
+### Ison
+
+- Ni is most prominent, moreso than Ga even.
+- Ga as final, naturally
+- Di, when the melody occupies a hard-diatonic agia tetrachord, cadencing on Di
+
+## Grave, Aanes,
 
 # Plagal Mode Four
 
