@@ -574,3 +574,48 @@ Boyer, Chapter 3, Lesson II, pp. 207–222.
 - Di, when the melody moves into the upper tetrachord and the Agia modal
   structure comes into play.
 - Lower Di, in anticipation of final cadences.
+
+## Triphone Neagie / Nana on Ga (Eirmologic)
+
+Boyer, Chapter 4, Lesson VI, pp. 358–368.
+Variant of the standard plagal 4 on Ni, where Ga becomes the effective base.
+
+### Basic Scale
+
+- Diatonic, either soft or hard; modal signature comes in two variants
+  - first variant is basically identical to Third Mode or Grave Mode except for their melodic theseis. Hard diatonic.
+  - second variant has Ga as base with phthora of Ni on Ga, transposing Ni's soft-diatonic tetrachord up a fourth. We can assume this as first-level default.
+- tetrachordal structure (assuming second variant):
+  - neagie tetrachord 12–10–8 Ni to Ga
+  - triphone tetrachord 12–10–8 Ga to Zo
+  - uncoupling tone 12 Zo to ni
+  - transposed Agia 12–10–8 ni to ga
+
+### Dominant Tones
+
+- Ga (base and final, cadence point for all cadence types)
+- Di (cadence point for incomplete cadences; pivot for phrases leading to Ni, evoking plagal fourth on Ni)
+- Ke (cadence point for incomplete cadences; parallels Bou in Plagal Fourth on Ni)
+- Ni (for incomplete cadences, evoking plagal fourth on Ni)
+
+### Melodic Attractions
+
+- Bou -> Ga
+  - Bou sharpened by two units for phrases cadencing on Ga
+  - Bou sharpened by two or four units for final cadences
+- Di -> Ke
+  - as a passing tone from Ga to Ke, upwards by two units
+  - as a neighbor tone or when cadencing on Ke, upwards by four units
+  - Di remains natural where Di is dominant, even when ascending
+- Pa -> Bou
+  - may be attacted up by two or four units in cadential phrases cadences on Ga
+
+### Reciting Tone
+
+- Ga, possibly from an ascending fourth from Ni
+
+### Ison
+
+- Ga, when headed towards a cadences on either Ga or Ke
+- Ni, when headed towards cadences on Di or Ni
+- Di, when melody ascends above zo, setting up a cadence on Di
