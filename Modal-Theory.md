@@ -201,10 +201,51 @@ Traditionally referred to just as "Third Mode"
 - base of Ga; or
 - secondary base of Pa (plagal first mode); or
 - Ni, when melody modulates to or evokes plagal fourth mode); or
-- Ke, hen the melody modulates to first mode on Ke
+- Ke, when the melody modulates to first mode on Ke
 
 Caution: the frequent changes should not be taken as a haphazard harmonization.
 These reflect the structure of the melody, and changes should be from the beginning of the phrase.
+
+
+## Lower Third Mode (Papadic)
+
+Boyer, Chapter 4, Lesson VII, pp. 369–374.
+
+### Basic Scale
+
+- soft diatonic
+- tetrachordal structure:
+  - neagie tetrachord, Ni to Ga, 12–10–8
+  - soft-diatonic nana tetrachord, Ga to Zo, 12–10–8
+    - Ke may be implicitly raised to form a perfect fifth from Pa when shifting into Plagal First on Pa.
+  - uncoupling tone Zo to Ni
+  - transposed agia, 12–10–8 Ni to high Ga'
+    - bou' may be flattened by 4 to create a perfect fifth hard diatonic tetrachord from Zo to Bou'
+
+### Dominant Tones
+
+same as eirmologic/sticheraric, but includes those of the grave mode and plagal fourth triphone
+
+- Ga, base
+- Pa (as Plagal I)
+- Ni (as Plagal IV)
+- Di (as transposed Mode I / Plagal I)
+- Ke (as transposed Legetos, and fifth of Plagal I on Pa)
+- upper Zo-flat (as transposed third mode)
+- upper ni (as transposed Agia)
+
+### Melodic Attractions
+
+A bit of a punt here in terms of the theororizing, since the mode is inherently so modulatory.
+
+### Reciting Tone
+
+not specified in JMB, assuming the same as eirmologic / sticheraric.
+
+### Ison
+
+- Ga, primarily,
+- but also, whatever it happens to modulate to or tonicize
 
 
 # Mode Four
