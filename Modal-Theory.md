@@ -516,9 +516,11 @@ basically the same as authentic first mode on Ke
 
 # Plagal Mode Two
 
+# Plagal Mode Three
+
 ## Grave, Plagal Mode Three (Eirmologic and Sticheraric)
 
-Boyer, Chapter 4, Leson V, pp. 346–357
+Boyer, Chapter 4, Lesson V, pp. 346–357
 
 ### Basic Scale
 
@@ -559,7 +561,68 @@ Boyer, Chapter 4, Leson V, pp. 346–357
 - Ga as final, naturally
 - Di, when the melody occupies a hard-diatonic agia tetrachord, cadencing on Di
 
-## Grave, Aanes,
+
+## Soft-Diatonic Grave Mode on Ζω (Sticheraric, Papadic)
+
+Boyer, Chapter 4, Lesson VIII, pp. 375–392.
+
+Seems like an odd one. It's a sort of "neighbor" mode; repertoire examples
+spend most of their time in other, more common, modes. 
+
+May even be called Πρωτόβαρυς "First-Grave", with two submode, indicating 
+which variant of the lower first mode is primarily at work in a given melody:
+- Τετράφωνος (at the fifth, Ga dominant)
+- Πεντάφονος (at the sixth, Di dominant)
+- Ἑπτάφωνος (at the octave, upper Zo dominant)
+
+### Basic Scale
+
+- soft diatonic ()
+- tetrachordal structure (classical repertoire):
+  - low agia, 12–10, Di-Ke-Zo
+  - barys tetrachord (Legetos), 8–12–10 Zo to Bou
+    - overlaps with Ananes, 10–8–12, Pa to Di
+  - legetos tetrachord, 8–12–12 Bou to Ke. (Note the 8–12–12) 
+  - Agia, 12–10–8, Di to ni (note overlap)
+  - 12, step up to pa from ni
+- alternate tetrochordal structure (found in 20th and 21st century practice: Legetos on Zo)
+  - low agia, 12–10, Di-Ke-Zo
+  - barys tetrachord (Legetos), 8–12–10 Zo to Bou
+  - uncoupling tone 12 Bou to Ga
+  - barys tetraphonos tetrachord 8–12–10 Ga to zo
+  - barys eptaphonos 8–12(–10) zo to pa (bou)
+  
+### Dominant Tones
+
+- Zo (base and final, cadence for complete and final cadences)
+- Pa (cadence point for complete and incomplete cadences; pivot point into first mode)
+- whatever other dominant tones from whatever it modulates into
+
+
+### Melodic Attractions
+
+- KE/Ke -> Zo/zo (both registers) 
+  - functions much like Pa in legetos
+  - when passing DI–KE–Zo, KE will be sharpened by four units
+  - when a lower neighbor to Zo, Ke will be sharpened by four or six units.
+- Ga
+  - when leaping directly from Zo, Ga may be sharpened by two units to form a perfect fifth/fourth.
+  - does not persist as a permanent inflection, at least not for classical repertoire
+- other attractions determined by neighbor mode in effect for the melody
+  
+### Reciting Tone
+
+- approach as if in lower first mode
+  - Ga for tetraphonos
+  - Di for pentaphonos
+- upper zo for ephaphonos
+
+### Ison
+
+- Zo, as base
+  - for Legetos on Zo, with the constant raised Ga, Zo is more stable and will remain there
+  - similarly for Barys Eptaphonos with the base as upper Zo
+- Pa, when melody changes to neighbor mode (frequent)
 
 # Plagal Mode Four
 
