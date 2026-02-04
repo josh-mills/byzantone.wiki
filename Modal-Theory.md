@@ -624,6 +624,49 @@ which variant of the lower first mode is primarily at work in a given melody:
   - similarly for Barys Eptaphonos with the base as upper Zo
 - Pa, when melody changes to neighbor mode (frequent)
 
+## Hard-Diatonic Grave Mode on Ζω-flat (Sticheraric, Papadic)
+
+Boyer, Chapter 4, Lesson IX, pp. 393–399.
+
+### Basic Scale
+
+- hard diatonic
+- tetrachordal structure:
+  - oops, all hard-diatonic tetrachords!
+  - 12-12-6 tetrachord Zo-flat to Bou-flat
+  - uncoupling tone Bou-flat to Ga
+  - 12-12-6 tetrachord Ga to Zo-flat
+  - 12-12-6 tetrachord low GA to Zo-flat (DI might be practical lower bound, though)
+
+### Dominant Tones
+
+- Zo-flat (base, final, also complete and incomplete cadence points)
+- Pa (for incomplete cadence)
+- Ga (for incomplete cadences)
+- Di (for incomplete cadences, and pivot into phrases on hard-diatonic Agia)
+- upper zo-flat (for incomplete cadences, occassionally also complete for the Heptaphone (octave) variant)
+- upper ni (for incomplete cadences for the heptaphone variant, where it's the second degree)
+
+### Melodic Attractions
+
+- Ke -> Zo-flat
+  - Ke can be sharpened by 2 units when ascending to Zo-flat, or 4 as a cadential neighbor
+- Di -> Ke
+  - In cadential figures (to Zo-flat), where Ke is raised, then Di will also be pulled up by 4 units
+- Ga -> Di
+  - When cadencing on Di, Ga will be attracted up by 4 or even 6 units
+
+### Reciting Tone
+
+Not applicable; the mode is almost exclusively papadic and fully written out.
+
+### Ison
+
+- Zo-flat, typically.
+- Ga, for phrases cadencing on upper ni
+- Di, for phrases in hard-diatonic Agia on Di
+- can follow melody when melody dips below Zo
+
 # Plagal Mode Four
 
 ## Neagie (Eirmologic, Sticheraric, Papadic)
