@@ -514,6 +514,61 @@ basically the same as authentic first mode on Ke
 
 - Ke. The practice of shifting to Di for cadence points is frowned upon.
 
+## Hard-Diatonic Aneanes modes
+
+Boyer, Chapter 4, Lesson X, pp. 400–408
+
+### Basic Scale
+
+- hard diatonic (results from ajem on Zo from soft diatonic expanding throughout the mode)
+
+### Pentaphone
+
+- treats upper Zo-flat as a dominant tone
+- basically the same sonority as Heptaphone variant of Grave mode on Zo-flat, but not extending into the lower range
+- ison remains on Pa
+
+### Phrygian
+
+- uses a disjoint 6–12–12 tetrachord (thus the name)
+  - may also go by name Πεντάφωνος, and share the modal signature of the pentaphone mode above; mind the details to see which variant is actually at play
+- puts hard-diatonic phthora of Ke on Pa / Ajem on Bou
+- tetrachordal structure:
+  - Ke to Pa, 6–12–12 (phthora of Ke on Ke, Ajem on Zo)
+  - Pa to Di, 6–12–12 (phthora of Ke on Pa, Ajem on Bou)
+  - Di to ni, 12–6–12 hard diatonic Agia (phthora of Ke on Ke, Ajem on Zo)
+  - Zo to Bou, overlap, 12–12–6, grave mode tetrachord on Zo (phthora of Ke on pa, Ajem on bou)
+  - step 12 up to ga
+- phrases may cadence following various hard-diatonic modes:
+  - lower Zo-flat (Grave mode)
+  - Pa (plagal first phrygian on Pa)
+  - Bou-flat (third mode or grave mode)
+  - Ga (Third Move or Grave mode)
+  - Di (hard-diatonic Agia)
+  - upper Zo-flat (Grave mode)
+- ison preferably remains on Pa, but may move around based on cadences in other modes
+
+### Minor (Μινόρε)
+
+- 12–6–12 tetrachordal structure with an 6-unit upward-attracted leading tone, so basically the same as a western classical minor mode.
+- transposition of the hard-diatonic Agia
+- tetrachordal structure:
+  - Pa to Di, 12–6–12
+  - Di to ni, 12–6–12
+  - uncoupling tone ni to pa
+  - pa to ga, 12–6
+  - lower end: Zo to Pa, 8–12, but Ni usually sharpened by 6 units as a leading tone to Pa
+- phthorae:
+  - phthora of Di on Pa (and Di)
+  - Ajem on Ga (and Zo)
+- dominant tones:
+  - Pa 
+    - attracts Ni, 6 units for the leading tone effect
+  - Ga
+  - Ke
+    - occasionally attracts Di upwards
+  - upper pa
+
 # Plagal Mode Two
 
 # Plagal Mode Three
