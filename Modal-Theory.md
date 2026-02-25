@@ -150,6 +150,63 @@ Boyer, Chapter 3, Lesson VI, pp. 254–267.
 
 # Mode Two
 
+## Soft Chromatic on Di (Eirmologic, Sticheraric, Papadic)
+
+Boyer, Chapter 5, Lesson I, pp. 419–434.
+
+### Basic Scale
+
+- Soft diatonic
+- The scale structure is theoretically complex, and could be sliced multiple ways. Soft diatonic tends to emphasize trichords rather than tetrachords, so we'll show it that way.
+  - Legetos trichord, Ke to Ni, 8–12
+  - Soft-chromatic pentachord, Ni to Di, composed of:
+    - Soft-chromatic trichord, Ni to Bou, 8–12
+    - Legetos trichord, Bou to Di, 8–12
+  - Soft-chromatic pentachord, Di to pa, composed of:
+    - Soft-chromatic trichord, Di to Zo, 8–14
+    - Legetos trichord, Zo to pa, 8–12
+  - Soft-chromatic trichord, pa to ga, 8–14
+- The core could also be viewed as tetrachords:
+  - Soft-chromatic tetrachord, Ni to Ga, 8–14–8
+  - uncoupling tone, Ga to Di, 12
+  - Soft-chromatic tetrachord, Di to ni, 8–14–8
+
+### Dominant Tones
+
+- Di, base and final, and cadence point for all cadence types
+- Bou, "melos" or mediant, a secondary base, cadence for complete and incomplete cadences.
+  - when Bou functions as the final (although not for final endings), we call the mode "mesos deuteros" (medial second).
+- upper zo, third from the base, cadence point for incomplete cadences
+- upper ni, at climactic moments (mode has become "triphone", tetrachordal organization, and the phrase is sung hard-diatonic)
+- Ni, fifth below base, cadence point for complete and incomplete cadences, mostly as an expressive device. "Plagalizes" the mode, pulls in hard-chromatic phthora
+
+### Melodic Attractions
+
+- Ga -> Di
+  - Ga is attracted upward by two units when an unaccented passing tone
+  - Ga is attracted upward by four units as an accented passing tone, or as a lower neighbor
+  - Ga is attracted upward by four or six units as a cadential leading tone
+- Pa -> Bou
+  - Pa is attracted upward by four units as a lower neighbor to Bou (between two iterations)
+  - Pa is attracted upward by four or six units as a cadential leading tone
+- Ke -> zo
+  - Ke may be attracted up by two or four units when the phrase cadences on zo
+- zo -> ni
+  - with ni as cadence point or dominant focus, zo will be attracted up by two or four units
+  - for a full cadence, zo will take hard-chromatic phthora
+
+### Reciting Tone
+
+- Di
+
+### Ison
+
+- Di, as the base
+  - some schools will have the ison drop to Bou when the melody drops below Di, but because Bou is _not_ a perfect fourth below Ke in the scale, this is not ideal
+  - lower octave DI as ison can compensate for the inversion
+- Ni, when plagalizing the mode and cadencing on Ni in hard chromatic
+
+
 # Mode Three
 
 ## Lower Third Mode (Eirmologic and Sticheraric)
