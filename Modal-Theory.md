@@ -628,6 +628,51 @@ Boyer, Chapter 4, Lesson X, pp. 400–408
 
 # Plagal Mode Two
 
+## Hard Chromatic Plagal Two on Pa (Sticheraric, Papadic)
+
+### Basic Scale
+
+- Hard Chromatic
+- tetrachordal structure is pretty straightforward: disjunct hard chromatic tetrachords
+  - DI to Ni, 6–20–4
+  - uncoupling tone Ni to Pa
+  - Pa to Di, 6–20–4
+  - uncoupling tone Di to Ke
+  - Ke to Pa, 6–20–4
+  - whole tone pa to bou
+- phrases on the Pa–Bou–Ga trichord, or Pa–Ni–Zo, may include the soft-chromatic phthora
+
+### Dominant Tones
+
+- Pa, base of scale, and cadence point for all cadence types _but not final endings_.
+- Di, cadence point for incomplete cadences, _and for final endings_.
+- Ke, cadence point for incomplete cadences
+- Ga, third of scale, in the papadic form and some old, slow sticheraric melodies
+
+### Melodic Attractions
+
+- Ni -> Pa
+  - as an unaccented passing tone, may be attracted upward by two units
+  - as an accented passing tone, or lower neighbor anticipating a cadence, attracted upward by four units
+  - as a cadential leading tone, attracted upward by four or six units
+- Ga -> Di
+  - this interval may sometimes be 6 units rather than 4 (i.e., 18, not 20, above Bou)
+  - may sometimes be attracted upward even further at some cadence points
+- tetrachordal structure is repeated, with these attractions replicated accordingly at the different transpositions
+  - low Di and Ke function as Pa, with attractions from low Ga and Di
+  - Ni and upper pa function as Di, with attractions from low Zo and upper ni.
+
+### Reciting Tone
+
+- Di
+- cadences on Pa
+
+### Ison
+
+- Pa, primarily
+- Ke, where melodies are in teh upper tetrachord
+- Di, as melodies may use the soft-diatonic Agia on Di.
+
 # Plagal Mode Three
 
 ## Grave, Plagal Mode Three (Eirmologic and Sticheraric)
