@@ -673,6 +673,52 @@ Boyer, Chapter 4, Lesson X, pp. 400–408
 - Ke, where melodies are in teh upper tetrachord
 - Di, as melodies may use the soft-diatonic Agia on Di.
 
+## Eirmologic Soft Chromatic Tetraphone Necheanes on Di and Bou
+
+Boyer, Chapter 5, Lesson IV, pp. 462–471
+
+### Basic Scale
+
+- soft chromatic
+- tetrachordal structure:
+  - Legetos trichord, 8–12 Ke to Ni
+  - Soft-chromatic pentachord, 8–14–8–12, Ni to Di
+    - Soft-chromatic trichord, 8–14, Ni to Bou
+    - Legetos trichord, 8–12, Bou to Di
+  - Soft-chromatic pentachord, 8–14–8–12, Di to Pa
+    - Soft-chromatic trichord, 8–14, Di to Zo
+    - Legetos trichord, 8–12, Zo to Pa
+  - Soft-chromatic trichord, 8–14, pa to ga
+- two variants of its modal signature, one showing base of Di, one a base of Bou with initial ascent to Di
+
+### Dominant Tones
+
+- Di, theoretical base, but as a cadence point, mostly incomplete cadences, and most final endings
+- Bou, secondary base (theoretically; in practice, more of a primary base), cadence point for all cadence types, and some final endings
+- Upper zo, a fifth above Bou, cadence point for incomplete cadences, usually at climactic moments or to set up a final cadence
+- Ni, a fifth below Di, cadence point for incomplete and complete cadences when the melody (re-)plagalizes; in such cases, phrases are usually accompanied yb a hard-chromatic fthora.
+
+### Melodic Attractions
+
+- Ga -> Di
+  - sharpened by two units as an unaccented passing tone from Bou up to Di
+  - sharpened by four units as an accented passing tone from Bou up to Di, or as a lower neighbor to Di anticipating a cadence
+  - sharpened by four or six units as a cadential leading tone
+- Pa -> Bou
+  - sharpened by four units as a lower neighber to Bou
+  - sharpened by six or eight units as a cadential leading tone
+- Ke -> zo
+  - sharpened by two or four units where the phrase cadences on zo
+
+### Reciting Tone
+
+- Di, with option of ascending from Bou
+
+### Ison
+
+- Di, and/or lower DI as a foundation
+- Ni, when melody moves into transposed plagal second tetrachord on Ni
+
 # Plagal Mode Three
 
 ## Grave, Plagal Mode Three (Eirmologic and Sticheraric)
