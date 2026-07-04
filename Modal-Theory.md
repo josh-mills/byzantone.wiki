@@ -481,6 +481,44 @@ See the other modes. They basically all apply.
 Hybrid, so, Pa, or Bou, or Di, each from the beginning of the phrase in question.
 
 
+## Soft-Chromatic Medial Legetos on Di / Bou
+
+Boyer, Chapter 5, Lesson V, pp. 472–479.
+
+### Basic Scale
+
+- soft-chromatic
+- legetos structure, but with soft-chromatic intervals
+- _Very_ similar in structure to plagal second mode; primary difference is in the specific melodic theseis
+
+### Dominant Tones
+
+- Di, base (but not "final", although it is the point of its final endings), cadence point for incomplete cadences
+- Bou, secondary base, final, cadence point for complete cadences
+- zo, as a dominant but non-cadential tone when phrase cadences on Di, but not usually a cadence point
+
+### Melodic Attractions
+
+- Ga -> Di
+  - Upward by two units when an unaccented passing tone
+  - Upward by four units when an accented passing tone 
+  - Upward by four units when lower neighbor in a phrase cadencing on Di
+  - Upward by four or six units as a cadential leading tone
+- Pa -> Bou
+  - Upward by four units as a lower neighbor tone to Bou
+  - Upward by six or eighth units as a cadential leading tone
+- Ke -> zo
+  - Upward by two or four units in phrases that cadence on upper zo 
+
+### Reciting Tone
+
+- Di, reciting tone
+
+### Ison
+
+- Di, even when the melody dips below
+- option of lower DI for creating stability
+
 # Plagal Mode One
 
 ## Sticheraric / Papadic Plagal First (Aneanes)
